@@ -1,1 +1,1 @@
-We do not track or store any user-data.
+We do not track or store any user- or usage-data.
